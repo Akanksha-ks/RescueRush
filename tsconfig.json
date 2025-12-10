@@ -2,12 +2,15 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true,
+    "skipLibCheck": true,          // ✅ Add this
+    "noEmit": true,                // ✅ Add this
     "paths": {
       "@/*": [
         "./*"
       ]
     }
   },
+
   "include": [
     "**/*.ts",
     "**/*.tsx",
