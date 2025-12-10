@@ -142,9 +142,6 @@
       "router": { "origin": false },
       "eas": { "projectId": "5ecbe871-7c42-4e5a-a632-aed27c105aa4" },
 
-      "GOOGLE_MAPS_API_KEY": "AIzaSyBjS5Hk9C53y6XV5mSXgp3sHraAmecBj2I",
-      "MAPBOX_ACCESS_TOKEN": "pk.eyJ1IjoiYWthbmtzaGEta3MiLCJhIjoiY21pNGM0bTlvMDFiOTJpc2hmdHpyY3R1aSJ9.d4zebVJnR1Mk2S560imsgw",
-      "OPENROUTE_API_KEY": "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjlmM2I0YWMxZjVjNjQ1MjJiNGIxOGE5NTA3YzYyMzI3IiwiaCI6Im11cm11cjY0In0="
     },
 
     "owner": "akanksha_ks2",
